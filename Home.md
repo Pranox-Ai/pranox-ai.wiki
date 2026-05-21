@@ -1,7 +1,7 @@
 # PRANOX AI
 
 <p align="center">
-  <img src="https://pranox-ai.onrender.com/static/favicon-32x32.png" width="120" alt="Pranox AI Logo">
+  <img src="https://pranox-ai.onrender.com/static/apple-touch-icon.png" width="180" alt="Pranox AI Logo">
 </p>
 
 <h1 align="center">PRANOX AI</h1>
@@ -14,112 +14,137 @@
   Conversational AI • Multimodal Intelligence • Productivity Automation • AI Infrastructure
 </p>
 
+<p align="center">
+  <a href="https://pranox-ai.onrender.com"><strong>Website</strong></a> •
+  <a href="https://github.com/Pranox-Ai/pranox-ai"><strong>GitHub</strong></a> •
+  <a href="https://x.com/Pranoxgroups"><strong>X</strong></a> •
+  <a href="https://www.instagram.com/pranoxgroups"><strong>Instagram</strong></a> •
+  <a href="https://www.linkedin.com/in/chetansaipranav-r-a6b18333b"><strong>LinkedIn</strong></a>
+</p>
+
 ---
 
-# Introduction
+<p align="center">
+  <img src="https://img.shields.io/badge/AI-Powered-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Flask-Backend-black?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Groq-AI-green?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Render-Deployment-purple?style=for-the-badge">
+</p>
 
-Pranox AI is an advanced artificial intelligence platform focused on building intelligent, scalable, and accessible AI solutions for modern users.
+---
+
+# 🚀 Introduction
+
+Pranox AI is a next-generation artificial intelligence platform focused on building intelligent, scalable, and accessible AI systems for modern users.
 
 The platform combines:
-- conversational intelligence,
-- AI-powered productivity tools,
-- multimodal understanding,
-- smart automation,
-- and modern web technologies
+- Conversational Intelligence
+- Multimodal AI
+- Productivity Automation
+- Intelligent File Analysis
+- AI Image Understanding
+- AI Image Generation
+- Smart Memory Systems
+- Secure Authentication
 
-into a unified AI ecosystem.
+into a unified AI ecosystem designed for productivity, creativity, and intelligent assistance.
 
-Pranox AI was founded and developed by **Chetansaipranav R** in January 2026 with the vision of creating a highly capable AI assistant platform that evolves beyond traditional chatbot experiences.
+Founded by **Chetansaipranav R** in January 2026, Pranox AI is designed to evolve beyond traditional chatbot experiences into a complete AI productivity and intelligence platform.
 
 ---
 
-# Vision
+# 🌍 Vision
 
-Our vision is to create a globally accessible AI ecosystem capable of assisting individuals, developers, creators, businesses, and organizations through intelligent automation and next-generation AI systems.
+Our vision is to create a globally accessible AI ecosystem capable of helping users:
+- learn faster,
+- create smarter,
+- communicate better,
+- and automate workflows intelligently.
 
 Pranox AI aims to become:
 - highly intelligent,
-- deeply personalized,
 - multimodal,
 - scalable,
+- personalized,
 - and universally accessible.
 
 ---
 
-# Mission
+# 🎯 Mission
 
 Pranox AI is built to:
 - simplify complex tasks,
 - increase productivity,
-- accelerate learning,
+- accelerate innovation,
 - improve creativity,
 - and make advanced AI tools available to everyone.
 
-We believe artificial intelligence should not only answer questions — it should actively help users build, create, automate, and innovate.
+We believe AI should not only answer questions —
+it should actively help people build, create, solve, and innovate.
 
 ---
 
-# Core Capabilities
+# ⚡ Core Features
 
-# 1. Conversational AI System
+# 1. Conversational AI Assistant
 
 Pranox AI includes an advanced conversational assistant capable of:
 - natural conversations,
 - contextual understanding,
 - coding assistance,
-- reasoning,
-- educational explanations,
-- technical support,
-- and intelligent response generation.
+- technical explanations,
+- intelligent reasoning,
+- educational support,
+- and productivity assistance.
 
 ### Features
-- Context-aware responses
-- Session continuity
+- Context-aware conversations
+- Fast AI responses
+- Multi-turn memory
 - Personalized interactions
-- Smart memory system
-- Multi-turn conversations
-- Fast inference using Groq infrastructure
+- Smart conversational flow
+- Real-time assistance
 
 ---
 
 # 2. AI Resume Generator
 
-The platform provides AI-powered resume generation tools that help users create professional resumes instantly.
+The platform provides intelligent resume generation tools that help users create professional resumes instantly.
 
 ### Capabilities
-- Structured resume generation
-- Professional formatting
+- ATS-friendly formatting
+- Structured layouts
+- AI-generated summaries
 - Skills optimization
-- Career-focused summaries
-- Clean PDF exports
-- ATS-friendly layouts
+- Professional formatting
+- PDF export support
 
 ---
 
 # 3. AI Email Writer
 
-Pranox AI can generate professional emails with different communication styles.
+Pranox AI can generate professional emails in multiple tones and styles.
 
 ### Supported Styles
 - Professional
 - Formal
-- Business
 - Friendly
 - Casual
 - Technical
+- Business
 
 ### Use Cases
 - Business communication
-- Client outreach
 - Internship applications
+- Professional outreach
 - Team communication
-- Professional networking
+- Networking emails
 
 ---
 
 # 4. Intelligent File Analysis
 
-Pranox AI supports advanced document understanding and file analysis.
+Pranox AI supports advanced document understanding and intelligent file analysis.
 
 ### Supported Formats
 - PDF
@@ -130,207 +155,202 @@ Pranox AI supports advanced document understanding and file analysis.
 - TXT
 - JSON
 - XML
-- ZIP archives
-- Source code files
+- ZIP
+- Source Code Files
 - Images
 
-### Analysis Features
-- AI summarization
+### AI Analysis Features
+- Document summarization
 - OCR extraction
 - Spreadsheet analysis
 - Code understanding
 - Presentation extraction
-- Document interpretation
-- Structured information analysis
+- Smart explanations
+- Structured analysis
 
 ---
 
 # 5. AI Vision System
 
-The multimodal vision system allows users to upload images and interact with them intelligently.
+The multimodal AI vision engine allows users to upload images and interact with them intelligently.
 
 ### Capabilities
 - Scene understanding
 - Screenshot analysis
-- OCR text reading
-- Diagram interpretation
+- OCR text extraction
 - UI understanding
+- Diagram interpretation
 - Object identification
-- Image explanation
-- Technical image analysis
+- Technical image explanation
 
 ---
 
 # 6. AI Image Generation
 
-Pranox AI supports text-to-image generation powered by advanced diffusion models.
+Pranox AI supports AI-powered text-to-image generation using modern diffusion models.
 
-### Supported Generation Types
+### Supported Generations
 - Realistic images
 - Illustrations
-- Digital artwork
 - Wallpapers
 - Creative concepts
-- AI-generated scenes
+- AI art
+- Digital designs
 - Visual prototypes
 
 ---
 
-# 7. Authentication & User System
+# 7. Authentication System
 
-The platform includes secure authentication powered by Google OAuth.
+Pranox AI includes secure Google OAuth authentication.
 
-### Features
-- Secure login
-- Protected sessions
-- User dashboards
-- Personalized AI experiences
+### Security Features
+- Secure login system
+- Protected user sessions
+- Personalized dashboards
 - Secure authentication flow
 
 ---
 
 # 8. Persistent AI Memory
 
-Pranox AI includes a lightweight contextual memory engine capable of remembering:
+Pranox AI includes a contextual memory engine capable of remembering:
 - usernames,
-- conversation details,
 - preferences,
+- conversation details,
 - and personalized information.
 
-This enables more natural and intelligent interactions.
+This enables more intelligent and natural conversations.
 
 ---
 
-# Technical Architecture
+# 🏗 Technology Stack
 
-Pranox AI follows a modular full-stack architecture.
-
-## Frontend Layer
+## Frontend
 - HTML5
 - CSS3
 - JavaScript
 
-## Backend Layer
+## Backend
 - Python
-- Flask Framework
+- Flask
 
 ## AI Infrastructure
-- API
+- Groq API
 - Llama Models
-- Multimodal Vision Models
+- Vision Models
 
-## Database Layer
+## Database
 - SQLite
 
-## Deployment Infrastructure
-- Render Cloud Platform
+## Cloud Deployment
+- Render
 
 ## Version Control
 - GitHub
 
 ---
 
-# Infrastructure Design
+# 🧠 System Architecture
 
-The system architecture is designed around modular scalability.
+Pranox AI follows a modular scalable architecture:
 
-## Main Components
-1. User Interface Layer
+1. Frontend Interface Layer
 2. Authentication Layer
 3. AI Processing Layer
 4. File Processing Engine
-5. Memory System
+5. Memory Engine
 6. Database Layer
-7. External AI Service Integration
-8. Deployment Infrastructure
+7. Cloud Deployment Infrastructure
 
 This architecture enables:
-- easier scalability,
+- scalability,
 - modular upgrades,
-- performance optimization,
+- high performance,
+- easier maintenance,
 - and future enterprise expansion.
 
 ---
 
-# Security
+# 🔐 Security
 
 Pranox AI includes multiple security-focused implementations.
 
-### Security Features
+### Security Measures
 - OAuth authentication
-- Secure session handling
-- Protected API endpoints
-- Environment variable isolation
-- File upload limitations
-- Request validation
-- Secure deployment practices
+- Secure sessions
+- Protected API routes
+- Environment variable protection
+- File upload validation
+- Request protection
+- Secure deployment infrastructure
 
 ---
 
-# Performance Goals
+# 📈 Performance Goals
 
 Pranox AI is optimized for:
 - fast response generation,
-- responsive UI experience,
+- responsive UI,
 - efficient AI inference,
 - scalable deployment,
 - and modern cloud infrastructure.
 
 ---
 
-# Product Philosophy
+# 💡 Product Philosophy
 
-Pranox AI is designed around three core principles:
+Pranox AI is built around three core principles:
 
 ## Intelligence
-AI should provide useful, accurate, and context-aware assistance.
+AI should provide useful, context-aware, and intelligent assistance.
 
 ## Accessibility
 Advanced AI tools should be available to everyone.
 
 ## Simplicity
-Powerful technology should remain easy to use.
+Powerful AI systems should remain easy and intuitive to use.
 
 ---
 
-# Development Roadmap
+# 🛣 Development Roadmap
 
 # Phase 1 — Foundation ✅
 - Conversational AI
-- Resume generation
-- Email generation
-- Google authentication
-- File upload system
-- AI image analysis
-- Image generation
-- Deployment infrastructure
+- Resume Generator
+- Email Generator
+- Google Authentication
+- File Upload Analysis
+- AI Vision System
+- AI Image Generation
+- Cloud Deployment
 
 ---
 
 # Phase 2 — Expansion 🚀
 Planned:
-- Voice assistant
-- Real-time AI search
-- Advanced memory engine
-- Better multimodal understanding
-- AI workflow tools
-- Smart recommendations
+- Voice Assistant
+- Advanced Memory Engine
+- AI Workflow Tools
+- Better Multimodal Understanding
+- Smart Recommendations
+- Real-Time Web Intelligence
 
 ---
 
 # Phase 3 — Ecosystem 🌍
-Future goals:
-- Mobile applications
-- AI agents
-- Team collaboration systems
-- API platform
-- Enterprise dashboard
-- AI automation suite
-- Multi-language support
+Future Goals:
+- Mobile Applications
+- AI Agents
+- Team Collaboration Platform
+- Developer APIs
+- Enterprise Dashboard
+- AI Automation Suite
+- Multi-language Support
 
 ---
 
-# Founder
+# 👨‍💻 Founder
 
 ## Chetansaipranav R
 
@@ -343,12 +363,12 @@ Focused on building scalable next-generation AI systems and intelligent producti
 
 ---
 
-# Official Links
+# 🌐 Official Links
 
 ## Website
 https://pranox-ai.onrender.com
 
-## GitHub
+## GitHub Repository
 https://github.com/Pranox-Ai/pranox-ai
 
 ## Instagram
@@ -362,15 +382,23 @@ https://www.linkedin.com/in/chetansaipranav-r-a6b18333b
 
 ---
 
-# Contribution
+# 🤝 Contribution
 
-Contributions, feedback, ideas, and collaboration opportunities are welcome.
+Contributions, ideas, feature suggestions, and collaboration opportunities are welcome.
 
-Pranox AI is continuously evolving with the goal of building a powerful and accessible AI ecosystem.
+Pranox AI is continuously evolving with the goal of building a powerful, intelligent, and accessible AI ecosystem.
 
 ---
 
-# Final Statement
+# 📜 License
+
+Copyright © 2026 Pranox AI
+
+All rights reserved.
+
+---
+
+# 🚀 Final Statement
 
 Pranox AI represents the beginning of a larger vision:
 
