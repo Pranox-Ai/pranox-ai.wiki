@@ -27,7 +27,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/AI-Powered-blue?style=for-the-badge">
   <img src="https://img.shields.io/badge/Flask-Backend-black?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Groq-AI-green?style=for-the-badge">
+  <img src="https://img.shields.io/badge/AI-green?style=for-the-badge">
   <img src="https://img.shields.io/badge/Render-Deployment-purple?style=for-the-badge">
 </p>
 
@@ -236,7 +236,7 @@ This enables more intelligent and natural conversations.
 - Flask
 
 ## AI Infrastructure
-- Groq API
+- API
 - Llama Models
 - Vision Models
 
