@@ -32,6 +32,7 @@
     <img src="https://img.shields.io/badge/Instagram-Pranox_Groups-111827?style=for-the-badge&logo=instagram">
   </a>
  <a href="https://www.producthunt.com/@pranoxai">
+</a>
 
 </p>
 
