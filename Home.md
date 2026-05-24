@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  Conversational AI • Multimodal Intelligence • Productivity Automation • Intelligent Infrastructure
+  Conversational AI • Deep Research • Multimodal Intelligence • Productivity Automation • Intelligent Infrastructure
 </p>
 
 <p align="center">
@@ -42,10 +42,11 @@
 
 # 🧠 About Pranox AI
 
-Pranox AI is a modern artificial intelligence platform engineered to provide intelligent, scalable, and user-friendly AI experiences through advanced conversational systems, multimodal understanding, productivity automation, and AI-powered workflows.
+Pranox AI is a modern artificial intelligence platform engineered to provide intelligent, scalable, and user-friendly AI experiences through advanced conversational systems, Deep Research, multimodal understanding, productivity automation, and AI-powered workflows.
 
 The platform combines cutting-edge AI infrastructure with modern web technologies to create an ecosystem focused on:
 - intelligent assistance,
+- Deep Research with live web sources,
 - real-time productivity,
 - advanced automation,
 - contextual AI interactions,
@@ -57,10 +58,11 @@ Pranox AI was founded and developed by **Chetansaipranav R** in January 2026.
 
 # 🚀 Vision
 
-To build a globally accessible AI ecosystem capable of empowering individuals, developers, businesses, and creators through intelligent automation and next-generation AI systems.
+To build a globally accessible AI ecosystem capable of empowering individuals, developers, businesses, and creators through intelligent automation, Deep Research, and next-generation AI systems.
 
 Pranox AI aims to become:
 - highly intelligent,
+- research-capable,
 - multimodal,
 - adaptive,
 - scalable,
@@ -75,6 +77,7 @@ Pranox AI is built with the mission of:
 - accelerating productivity,
 - improving creativity,
 - enhancing learning,
+- enabling deeper research,
 - and making advanced AI technologies accessible to everyone.
 
 We believe artificial intelligence should not replace human creativity —
@@ -105,7 +108,34 @@ Pranox AI includes a powerful conversational AI assistant capable of:
 
 ---
 
-# 2. AI Productivity Suite
+# 2. Deep Research Engine
+
+Pranox AI includes a dedicated Deep Research system designed for users who need detailed, source-based answers from multiple web sources.
+
+The Deep Research engine can plan research steps, search live web sources, read relevant pages, check missing information, and generate structured research reports.
+
+### Capabilities
+- Live web research
+- Multi-source information gathering
+- Source reading and analysis
+- Research planning
+- Gap checking
+- Structured report generation
+- Source-based answers
+- Related follow-up questions
+
+### Use Cases
+- Academic research
+- Technology comparisons
+- Market research
+- Current updates
+- Product and industry analysis
+- Study material preparation
+- Complex topic exploration
+
+---
+
+# 3. AI Productivity Suite
 
 The platform includes AI-powered productivity tools designed to help users complete tasks faster and more efficiently.
 
@@ -128,7 +158,7 @@ Generate professional emails with multiple tones:
 
 ---
 
-# 3. Intelligent File Processing System
+# 4. Intelligent File Processing System
 
 Pranox AI supports advanced document analysis and intelligent file understanding.
 
@@ -156,7 +186,7 @@ Pranox AI supports advanced document analysis and intelligent file understanding
 
 ---
 
-# 4. Multimodal AI Vision System
+# 5. Multimodal AI Vision System
 
 The AI vision engine enables intelligent understanding of uploaded images and visual content.
 
@@ -171,7 +201,7 @@ The AI vision engine enables intelligent understanding of uploaded images and vi
 
 ---
 
-# 5. AI Image Generation
+# 6. AI Image Generation
 
 Pranox AI supports advanced text-to-image generation powered by modern diffusion infrastructure.
 
@@ -186,7 +216,7 @@ Pranox AI supports advanced text-to-image generation powered by modern diffusion
 
 ---
 
-# 6. Authentication Infrastructure
+# 7. Authentication Infrastructure
 
 Pranox AI uses secure authentication powered by Google OAuth.
 
@@ -199,7 +229,7 @@ Pranox AI uses secure authentication powered by Google OAuth.
 
 ---
 
-# 7. Persistent AI Memory
+# 8. Persistent AI Memory
 
 Pranox AI includes a contextual memory engine capable of storing:
 - usernames,
@@ -227,6 +257,14 @@ This allows more natural and intelligent user experiences.
 - Llama Models
 - Vision Models
 - Multimodal AI Systems
+- Deep Research Pipeline
+
+# Research Infrastructure
+- Live web search
+- Source reading
+- Research planning
+- Evidence collection
+- AI report synthesis
 
 # Database
 - SQLite
@@ -265,26 +303,37 @@ Handles:
 - file understanding,
 - and AI inference.
 
-### 4. File Processing Engine
+### 4. Deep Research Layer
+Responsible for:
+- research planning,
+- live web searching,
+- source reading,
+- evidence collection,
+- gap checking,
+- report synthesis,
+- and related question generation.
+
+### 5. File Processing Engine
 Responsible for:
 - document extraction,
 - OCR,
 - spreadsheet analysis,
 - and structured parsing.
 
-### 5. Memory Engine
+### 6. Memory Engine
 Handles:
 - user personalization,
 - contextual continuity,
 - and AI memory systems.
 
-### 6. Database Layer
+### 7. Database Layer
 Responsible for:
 - user data,
 - chat history,
+- research history,
 - and persistent storage.
 
-### 7. Cloud Deployment Infrastructure
+### 8. Cloud Deployment Infrastructure
 Provides:
 - scalability,
 - reliability,
@@ -311,6 +360,7 @@ Pranox AI includes multiple security-focused implementations.
 
 Pranox AI is optimized for:
 - fast AI response generation,
+- efficient Deep Research processing,
 - scalable cloud deployment,
 - responsive UI rendering,
 - efficient inference handling,
@@ -331,6 +381,8 @@ Advanced AI technologies should be accessible to everyone.
 # Simplicity
 Powerful systems should remain intuitive and easy to use.
 
+Deep Research follows the same philosophy by making complex research easier, faster, and more understandable for students, developers, creators, and productivity-focused users.
+
 ---
 
 # 🛣 Product Roadmap
@@ -338,6 +390,7 @@ Powerful systems should remain intuitive and easy to use.
 # Phase 1 — Foundation ✅
 Completed:
 - Conversational AI
+- Deep Research Engine
 - Resume Generator
 - AI Email Writer
 - Google Authentication
@@ -353,6 +406,7 @@ Planned:
 - Voice Assistant
 - Advanced Memory Engine
 - Real-Time AI Search
+- Deep Research Improvements
 - Workflow Automation
 - AI Recommendations
 - Improved Multimodal Understanding
@@ -367,6 +421,7 @@ Future Goals:
 - Developer APIs
 - Team Collaboration Platform
 - AI Automation Suite
+- Advanced Research Agents
 - Multi-language Support
 
 ---
@@ -380,7 +435,7 @@ Founder & Creator of Pranox AI
 Founded:
 January 2026
 
-Focused on building scalable next-generation AI systems, intelligent automation platforms, and modern AI infrastructure.
+Focused on building scalable next-generation AI systems, intelligent automation platforms, Deep Research systems, and modern AI infrastructure.
 
 ---
 
@@ -410,7 +465,7 @@ https://www.producthunt.com/@pranoxai
 
 Contributions, feature ideas, improvements, and collaboration opportunities are welcome.
 
-Pranox AI is continuously evolving with the goal of building a powerful, intelligent, and globally accessible AI ecosystem.
+Pranox AI is continuously evolving with the goal of building a powerful, intelligent, research-capable, and globally accessible AI ecosystem.
 
 ---
 
@@ -429,6 +484,7 @@ Pranox AI represents the beginning of a larger vision:
 To create intelligent systems that help people:
 - think faster,
 - build smarter,
+- research deeper,
 - communicate better,
 - automate efficiently,
 - and innovate without limits.
