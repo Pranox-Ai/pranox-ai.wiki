@@ -1,25 +1,16 @@
-<html><head></head><body>&lt;p align="center"&gt;
-  &lt;img src="https://pranox-ai.onrender.com/static/apple-touch-icon.png" width="200" alt="Pranox AI Logo"&gt;
-&lt;/p&gt;
-&lt;h1 align="center"&gt;Pranox AI&lt;/h1&gt;
-&lt;p align="center"&gt;
-  &lt;strong&gt;Next-Generation Artificial Intelligence Platform&lt;/strong&gt;&lt;br&gt;
-  Conversational AI · Deep Research · Multimodal Intelligence · Productivity Automation · Autonomous Agents
-&lt;/p&gt;
-&lt;p align="center"&gt;
-  &lt;a href="https://pranox-ai.onrender.com"&gt;&lt;img src="https://img.shields.io/badge/🌐_Website-Pranox_AI-111827?style=for-the-badge"&gt;&lt;/a&gt;
-  &lt;a href="https://github.com/Pranox-Ai/pranox-ai"&gt;&lt;img src="https://img.shields.io/badge/GitHub-Repository-111827?style=for-the-badge&amp;logo=github"&gt;&lt;/a&gt;
-  &lt;a href="https://x.com/Pranoxgroups"&gt;&lt;img src="https://img.shields.io/badge/X-Official_Account-111827?style=for-the-badge"&gt;&lt;/a&gt;
-  &lt;a href="https://www.instagram.com/pranoxgroups"&gt;&lt;img src="https://img.shields.io/badge/Instagram-Pranoxgroups-111827?style=for-the-badge&amp;logo=instagram"&gt;&lt;/a&gt;
-  &lt;a href="https://www.producthunt.com/@pranoxai"&gt;&lt;img src="https://img.shields.io/badge/Product_Hunt-@pranoxai-111827?style=for-the-badge&amp;logo=producthunt"&gt;&lt;/a&gt;
-&lt;/p&gt;
-&lt;p align="center"&gt;
-  &lt;img src="https://img.shields.io/badge/Status-Production-2ea44f?style=flat-square"&gt;
-  &lt;img src="https://img.shields.io/badge/Version-2.0-6f42c1?style=flat-square"&gt;
-  &lt;img src="https://img.shields.io/badge/Founded-January%202026-0052CC?style=flat-square"&gt;
-  &lt;img src="https://img.shields.io/badge/Primary%20Engine-Google%20Gemini-4285F4?style=flat-square"&gt;
-  &lt;img src="https://img.shields.io/badge/Fallback%20Engine-Groq%20LLaMA-FF6B35?style=flat-square"&gt;
-&lt;/p&gt;
+<html><head></head><body><h1>Pranox AI</h1>
+<p><strong>Next-Generation Artificial Intelligence Platform</strong></p>
+<p>Conversational AI · Deep Research · Multimodal Intelligence · Productivity Automation · Autonomous Agents</p>
+<p><a href="https://pranox-ai.onrender.com/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Website-Pranox_AI-111827?style=for-the-badge" alt="Website"></a>
+<a href="https://github.com/Pranox-Ai/pranox-ai"><img src="https://img.shields.io/badge/GitHub-Repository-111827?style=for-the-badge&amp;logo=github" alt="GitHub"></a>
+<a href="https://x.com/Pranoxgroups"><img src="https://img.shields.io/badge/X-Official_Account-111827?style=for-the-badge" alt="X"></a>
+<a href="https://www.instagram.com/pranoxgroups"><img src="https://img.shields.io/badge/Instagram-Pranoxgroups-111827?style=for-the-badge&amp;logo=instagram" alt="Instagram"></a>
+<a href="https://www.producthunt.com/@pranoxai"><img src="https://img.shields.io/badge/Product_Hunt-@pranoxai-111827?style=for-the-badge&amp;logo=producthunt" alt="Product Hunt"></a></p>
+<p><img src="https://img.shields.io/badge/Status-Production-2ea44f?style=flat-square" alt="Status">
+<img src="https://img.shields.io/badge/Version-2.0-6f42c1?style=flat-square" alt="Version">
+<img src="https://img.shields.io/badge/Founded-January%202026-0052CC?style=flat-square" alt="Founded">
+<img src="https://img.shields.io/badge/Primary%20Engine-Google%20Gemini-4285F4?style=flat-square" alt="Primary Engine">
+<img src="https://img.shields.io/badge/Fallback%20Engine-Groq%20LLaMA-FF6B35?style=flat-square" alt="Fallback Engine"></p>
 <hr>
 <h2>Table of Contents</h2>
 <ol>
@@ -28,14 +19,14 @@
 <li><a href="https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#3-vision--mission">Vision &amp; Mission</a></li>
 <li><a href="https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#4-platform-capabilities">Platform Capabilities</a>
 <ul>
-<li><a href="https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#41-conversational-intelligence-engine">Conversational Intelligence Engine</a></li>
-<li><a href="https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#42-deep-research-engine">Deep Research Engine</a></li>
-<li><a href="https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#43-ai-productivity-suite">AI Productivity Suite</a></li>
-<li><a href="https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#44-intelligent-file-processing-system">Intelligent File Processing System</a></li>
-<li><a href="https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#45-multimodal-ai-vision-system">Multimodal AI Vision System</a></li>
-<li><a href="https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#46-ai-image-generation">AI Image Generation</a></li>
-<li><a href="https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#47-authentication-infrastructure">Authentication Infrastructure</a></li>
-<li><a href="https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#48-persistent-ai-memory">Persistent AI Memory</a></li>
+<li><a href="https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#41-conversational-intelligence-engine">4.1 Conversational Intelligence Engine</a></li>
+<li><a href="https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#42-deep-research-engine">4.2 Deep Research Engine</a></li>
+<li><a href="https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#43-ai-productivity-suite">4.3 AI Productivity Suite</a></li>
+<li><a href="https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#44-intelligent-file-processing-system">4.4 Intelligent File Processing System</a></li>
+<li><a href="https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#45-multimodal-ai-vision-system">4.5 Multimodal AI Vision System</a></li>
+<li><a href="https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#46-ai-image-generation">4.6 AI Image Generation</a></li>
+<li><a href="https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#47-authentication-infrastructure">4.7 Authentication Infrastructure</a></li>
+<li><a href="https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#48-persistent-ai-memory">4.8 Persistent AI Memory</a></li>
 </ul>
 </li>
 <li><a href="https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#5-technical-infrastructure">Technical Infrastructure</a></li>
@@ -54,13 +45,13 @@
 <p>Pranox AI is a modern, production-deployed artificial intelligence platform engineered to deliver intelligent, scalable, and user-friendly AI experiences. The platform is built around a dual-engine AI infrastructure — <strong>Google Gemini API</strong> as the primary synthesis engine and <strong>Groq (LLaMA)</strong> as the high-speed fallback — ensuring maximum quality with zero-downtime resilience.</p>
 <p>The platform is designed for:</p>
 <ul>
-<li>intelligent, context-aware conversational assistance</li>
-<li>parallel Deep Research with live web synthesis and real-time streaming</li>
-<li>multimodal understanding across text, documents, and images</li>
-<li>productivity automation through Email Writing and Resume Generation</li>
-<li>autonomous agent workflows <em>(in active development)</em></li>
+<li>Intelligent, context-aware conversational assistance</li>
+<li>Parallel Deep Research with live web synthesis and real-time streaming</li>
+<li>Multimodal understanding across text, documents, and images</li>
+<li>Productivity automation through Email Writing and Resume Generation</li>
+<li>Autonomous agent workflows <em>(in active development)</em></li>
 </ul>
-<p>Pranox AI was founded and developed entirely by <strong>Chetansaipranav R</strong> in January 2026 as a solo project, growing from four standalone tools into a full-stack production AI platform deployed at scale on Render Cloud.</p>
+<p>Pranox AI was founded and developed entirely by <strong>Chetansaipranav R</strong> in January 2026 as a solo project, growing from four standalone tools into a full-stack production AI platform.</p>
 <hr>
 <h2>2. What's New in v2.0</h2>
 <blockquote>
@@ -69,26 +60,26 @@
 
 # | Update | Description
 -- | -- | --
-1 | Google Gemini API Integration | Gemini is now the primary synthesis engine for Deep Research, replacing single-model output with higher-quality, more structured reports
-2 | Dual-Engine Architecture | Groq (LLaMA) automatically activates as fallback when Gemini is unavailable — guaranteeing 100% uptime across the research pipeline
-3 | Parallel Deep Research | Multi-source research now executes in parallel using Python ThreadPoolExecutor — significantly reducing total research time
-4 | SSE Real-Time Streaming | Deep Research results are streamed token-by-token via Server-Sent Events — users see results as they generate, with no waiting for full completion
-5 | Multi-File Upload (10 files) | Document analysis scaled from single-file to concurrent 10-file upload, with parallel processing and cross-document synthesis
-6 | Thinking Effort Selector | Users can now select AI reasoning depth: Off / Low / Medium / High — directly controlling speed vs. quality tradeoffs per query
-7 | LLM-Driven Search Decision | Replaced keyword-based web search triggers with an AI-decided search_decision() function that autonomously determines when live web data is required — mirrors search behavior of ChatGPT and Perplexity
-8 | Emotion Detection | The chat system now detects user emotional tone and adapts response style accordingly for a more natural, human-aware conversation experience
-9 | Production Stability Fix | Resolved concurrent.futures.TimeoutError on Render's free tier caused by ThreadPoolExecutor resource exhaustion — implemented timeout guards and graceful degradation
+1 | Google Gemini API Integration | Gemini is now the primary synthesis engine for Deep Research — higher quality, structured reports
+2 | Dual-Engine Architecture | Groq (LLaMA) automatically activates as fallback when Gemini is unavailable — 100% uptime
+3 | Parallel Deep Research | Multi-source research executes in parallel via Python ThreadPoolExecutor — significantly faster
+4 | SSE Real-Time Streaming | Deep Research results stream token-by-token via Server-Sent Events — no waiting for full response
+5 | Multi-File Upload (10 files) | Document analysis scaled from single-file to concurrent 10-file upload with cross-document synthesis
+6 | Thinking Effort Selector | Per-query AI depth: Off / Low / Medium / High — user controls speed vs. quality tradeoff
+7 | LLM-Driven Search Decision | AI autonomously decides when live web data is needed — replaces unreliable keyword matching
+8 | Emotion Detection | Chat detects user emotional tone and adapts response style for natural conversations
+9 | Production Stability Fix | Resolved concurrent.futures.TimeoutError on Render free tier — timeout guards + graceful fallback
 
 
 <hr>
 <h2>13. Contributing</h2>
 <p>Contributions, feature ideas, bug reports, and collaboration opportunities are welcome.</p>
-<p><strong>To contribute:</strong></p>
+<p><strong>Steps to contribute:</strong></p>
 <ol>
 <li>Fork the repository</li>
-<li>Create a new feature branch (<code>git checkout -b feature/your-feature-name</code>)</li>
-<li>Commit your changes (<code>git commit -m 'Add: your feature description'</code>)</li>
-<li>Push to the branch (<code>git push origin feature/your-feature-name</code>)</li>
+<li>Create a new feature branch — <code>git checkout -b feature/your-feature-name</code></li>
+<li>Commit your changes — <code>git commit -m 'Add: your feature description'</code></li>
+<li>Push to the branch — <code>git push origin feature/your-feature-name</code></li>
 <li>Open a Pull Request</li>
 </ol>
 <p>For major changes, please open an issue first to discuss what you would like to change.</p>
@@ -102,37 +93,24 @@ or its components is strictly prohibited without prior written permission
 from the copyright holder.
 </code></pre>
 <hr>
-&lt;p align="center"&gt;
-  &lt;strong&gt;Pranox AI&lt;/strong&gt; · Built with ❤️ by Chetansaipranav R · Davanagere, Karnataka · 2026
-&lt;/p&gt;
-&lt;p align="center"&gt;
-  Artificial Intelligence should not replace human creativity — it should amplify human potential.
-&lt;/p&gt;</body></html><p align="center">
-  <img src="https://pranox-ai.onrender.com/static/apple-touch-icon.png" width="200" alt="Pranox AI Logo">
-</p>
+<p><em>Pranox AI · Built by Chetansaipranav R · Davanagere, Karnataka · 2026</em></p>
+<p><em>Artificial Intelligence should not replace human creativity — it should amplify human potential.</em></p></body></html># Pranox AI
 
-<h1 align="center">Pranox AI</h1>
+**Next-Generation Artificial Intelligence Platform**
 
-<p align="center">
-  <strong>Next-Generation Artificial Intelligence Platform</strong><br>
-  Conversational AI · Deep Research · Multimodal Intelligence · Productivity Automation · Autonomous Agents
-</p>
+Conversational AI · Deep Research · Multimodal Intelligence · Productivity Automation · Autonomous Agents
 
-<p align="center">
-  <a href="https://pranox-ai.onrender.com"><img src="https://img.shields.io/badge/🌐_Website-Pranox_AI-111827?style=for-the-badge"></a>
-  <a href="https://github.com/Pranox-Ai/pranox-ai"><img src="https://img.shields.io/badge/GitHub-Repository-111827?style=for-the-badge&logo=github"></a>
-  <a href="https://x.com/Pranoxgroups"><img src="https://img.shields.io/badge/X-Official_Account-111827?style=for-the-badge"></a>
-  <a href="https://www.instagram.com/pranoxgroups"><img src="https://img.shields.io/badge/Instagram-Pranoxgroups-111827?style=for-the-badge&logo=instagram"></a>
-  <a href="https://www.producthunt.com/@pranoxai"><img src="https://img.shields.io/badge/Product_Hunt-@pranoxai-111827?style=for-the-badge&logo=producthunt"></a>
-</p>
+[![Website](https://img.shields.io/badge/🌐_Website-Pranox_AI-111827?style=for-the-badge)](https://pranox-ai.onrender.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-111827?style=for-the-badge&logo=github)](https://github.com/Pranox-Ai/pranox-ai)
+[![X](https://img.shields.io/badge/X-Official_Account-111827?style=for-the-badge)](https://x.com/Pranoxgroups)
+[![Instagram](https://img.shields.io/badge/Instagram-Pranoxgroups-111827?style=for-the-badge&logo=instagram)](https://www.instagram.com/pranoxgroups)
+[![Product Hunt](https://img.shields.io/badge/Product_Hunt-@pranoxai-111827?style=for-the-badge&logo=producthunt)](https://www.producthunt.com/@pranoxai)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Production-2ea44f?style=flat-square">
-  <img src="https://img.shields.io/badge/Version-2.0-6f42c1?style=flat-square">
-  <img src="https://img.shields.io/badge/Founded-January%202026-0052CC?style=flat-square">
-  <img src="https://img.shields.io/badge/Primary%20Engine-Google%20Gemini-4285F4?style=flat-square">
-  <img src="https://img.shields.io/badge/Fallback%20Engine-Groq%20LLaMA-FF6B35?style=flat-square">
-</p>
+![Status](https://img.shields.io/badge/Status-Production-2ea44f?style=flat-square)
+![Version](https://img.shields.io/badge/Version-2.0-6f42c1?style=flat-square)
+![Founded](https://img.shields.io/badge/Founded-January%202026-0052CC?style=flat-square)
+![Primary Engine](https://img.shields.io/badge/Primary%20Engine-Google%20Gemini-4285F4?style=flat-square)
+![Fallback Engine](https://img.shields.io/badge/Fallback%20Engine-Groq%20LLaMA-FF6B35?style=flat-square)
 
 ---
 
@@ -142,14 +120,14 @@ from the copyright holder.
 2. [[What's New in v2.0](https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#2-whats-new-in-v20)](#2-whats-new-in-v20)
 3. [[Vision & Mission](https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#3-vision--mission)](#3-vision--mission)
 4. [[Platform Capabilities](https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#4-platform-capabilities)](#4-platform-capabilities)
-   - [[Conversational Intelligence Engine](https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#41-conversational-intelligence-engine)](#41-conversational-intelligence-engine)
-   - [[Deep Research Engine](https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#42-deep-research-engine)](#42-deep-research-engine)
-   - [[AI Productivity Suite](https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#43-ai-productivity-suite)](#43-ai-productivity-suite)
-   - [[Intelligent File Processing System](https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#44-intelligent-file-processing-system)](#44-intelligent-file-processing-system)
-   - [[Multimodal AI Vision System](https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#45-multimodal-ai-vision-system)](#45-multimodal-ai-vision-system)
-   - [[AI Image Generation](https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#46-ai-image-generation)](#46-ai-image-generation)
-   - [[Authentication Infrastructure](https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#47-authentication-infrastructure)](#47-authentication-infrastructure)
-   - [[Persistent AI Memory](https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#48-persistent-ai-memory)](#48-persistent-ai-memory)
+   - [[4.1 Conversational Intelligence Engine](https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#41-conversational-intelligence-engine)](#41-conversational-intelligence-engine)
+   - [[4.2 Deep Research Engine](https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#42-deep-research-engine)](#42-deep-research-engine)
+   - [[4.3 AI Productivity Suite](https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#43-ai-productivity-suite)](#43-ai-productivity-suite)
+   - [[4.4 Intelligent File Processing System](https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#44-intelligent-file-processing-system)](#44-intelligent-file-processing-system)
+   - [[4.5 Multimodal AI Vision System](https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#45-multimodal-ai-vision-system)](#45-multimodal-ai-vision-system)
+   - [[4.6 AI Image Generation](https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#46-ai-image-generation)](#46-ai-image-generation)
+   - [[4.7 Authentication Infrastructure](https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#47-authentication-infrastructure)](#47-authentication-infrastructure)
+   - [[4.8 Persistent AI Memory](https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#48-persistent-ai-memory)](#48-persistent-ai-memory)
 5. [[Technical Infrastructure](https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#5-technical-infrastructure)](#5-technical-infrastructure)
 6. [[System Architecture](https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#6-system-architecture)](#6-system-architecture)
 7. [[AI Engine Architecture](https://claude.ai/chat/0262dfb5-959b-4f55-aba5-cdbfac240455#7-ai-engine-architecture)](#7-ai-engine-architecture)
@@ -169,13 +147,13 @@ Pranox AI is a modern, production-deployed artificial intelligence platform engi
 
 The platform is designed for:
 
-- intelligent, context-aware conversational assistance
-- parallel Deep Research with live web synthesis and real-time streaming
-- multimodal understanding across text, documents, and images
-- productivity automation through Email Writing and Resume Generation
-- autonomous agent workflows *(in active development)*
+- Intelligent, context-aware conversational assistance
+- Parallel Deep Research with live web synthesis and real-time streaming
+- Multimodal understanding across text, documents, and images
+- Productivity automation through Email Writing and Resume Generation
+- Autonomous agent workflows *(in active development)*
 
-Pranox AI was founded and developed entirely by **Chetansaipranav R** in January 2026 as a solo project, growing from four standalone tools into a full-stack production AI platform deployed at scale on Render Cloud.
+Pranox AI was founded and developed entirely by **Chetansaipranav R** in January 2026 as a solo project, growing from four standalone tools into a full-stack production AI platform.
 
 ---
 
@@ -185,15 +163,15 @@ Pranox AI was founded and developed entirely by **Chetansaipranav R** in January
 
 | # | Update | Description |
 |---|--------|-------------|
-| 1 | **Google Gemini API Integration** | Gemini is now the primary synthesis engine for Deep Research, replacing single-model output with higher-quality, more structured reports |
-| 2 | **Dual-Engine Architecture** | Groq (LLaMA) automatically activates as fallback when Gemini is unavailable — guaranteeing 100% uptime across the research pipeline |
-| 3 | **Parallel Deep Research** | Multi-source research now executes in parallel using Python `ThreadPoolExecutor` — significantly reducing total research time |
-| 4 | **SSE Real-Time Streaming** | Deep Research results are streamed token-by-token via Server-Sent Events — users see results as they generate, with no waiting for full completion |
-| 5 | **Multi-File Upload (10 files)** | Document analysis scaled from single-file to concurrent 10-file upload, with parallel processing and cross-document synthesis |
-| 6 | **Thinking Effort Selector** | Users can now select AI reasoning depth: **Off / Low / Medium / High** — directly controlling speed vs. quality tradeoffs per query |
-| 7 | **LLM-Driven Search Decision** | Replaced keyword-based web search triggers with an AI-decided `search_decision()` function that autonomously determines when live web data is required — mirrors search behavior of ChatGPT and Perplexity |
-| 8 | **Emotion Detection** | The chat system now detects user emotional tone and adapts response style accordingly for a more natural, human-aware conversation experience |
-| 9 | **Production Stability Fix** | Resolved `concurrent.futures.TimeoutError` on Render's free tier caused by ThreadPoolExecutor resource exhaustion — implemented timeout guards and graceful degradation |
+| 1 | **Google Gemini API Integration** | Gemini is now the primary synthesis engine for Deep Research — higher quality, structured reports |
+| 2 | **Dual-Engine Architecture** | Groq (LLaMA) automatically activates as fallback when Gemini is unavailable — 100% uptime |
+| 3 | **Parallel Deep Research** | Multi-source research executes in parallel via Python `ThreadPoolExecutor` — significantly faster |
+| 4 | **SSE Real-Time Streaming** | Deep Research results stream token-by-token via Server-Sent Events — no waiting for full response |
+| 5 | **Multi-File Upload (10 files)** | Document analysis scaled from single-file to concurrent 10-file upload with cross-document synthesis |
+| 6 | **Thinking Effort Selector** | Per-query AI depth: **Off / Low / Medium / High** — user controls speed vs. quality tradeoff |
+| 7 | **LLM-Driven Search Decision** | AI autonomously decides when live web data is needed — replaces unreliable keyword matching |
+| 8 | **Emotion Detection** | Chat detects user emotional tone and adapts response style for natural conversations |
+| 9 | **Production Stability Fix** | Resolved `concurrent.futures.TimeoutError` on Render free tier — timeout guards + graceful fallback |
 
 ---
 
@@ -207,11 +185,11 @@ To build a globally accessible AI ecosystem capable of empowering individuals, d
 
 Pranox AI is built with the mission of:
 
-- simplifying complex tasks through intelligent automation
-- accelerating productivity for students, developers, and creators
-- delivering high-quality Deep Research without paywalls or gatekeeping
-- making advanced AI capabilities accessible to everyone, regardless of location or budget
-- building toward autonomous AI agents that can execute real-world workflows on behalf of users
+- Simplifying complex tasks through intelligent automation
+- Accelerating productivity for students, developers, and creators
+- Delivering high-quality Deep Research without paywalls or gatekeeping
+- Making advanced AI capabilities accessible to everyone, regardless of location or budget
+- Building toward autonomous AI agents that execute real-world workflows on behalf of users
 
 > *Artificial Intelligence should not replace human creativity — it should amplify human potential.*
 
@@ -232,21 +210,19 @@ Pranox AI is built with the mission of:
 
 A production-grade conversational AI system with intelligent search orchestration and emotion-aware response generation.
 
-**Core Features**
-
 | Feature | Description |
 |---------|-------------|
-| LLM-Driven Search Decision | An AI model autonomously decides whether a query requires live web data — no keyword matching, no false positives |
-| Emotion Detection | Detects user emotional tone and adapts response style for natural, human-aware conversations |
-| Context-Aware Multi-Turn | Maintains full conversation context across multiple turns for coherent, continuous interactions |
-| Thinking Effort Control | Per-query depth selector: Off / Low / Medium / High reasoning |
-| Fast AI Inference | Powered by Groq's ultra-low-latency LLaMA inference for real-time responses |
+| LLM-Driven Search Decision | AI autonomously decides whether a query needs live web data — no keyword guessing |
+| Emotion Detection | Detects user emotional tone and adapts response style naturally |
+| Context-Aware Multi-Turn | Maintains full conversation context across multiple turns |
+| Thinking Effort Control | Per-query depth selector: Off / Low / Medium / High |
+| Fast AI Inference | Powered by Groq's ultra-low-latency LLaMA inference |
 
 ---
 
 ### 4.2 Deep Research Engine
 
-A production-level parallel research system powered by Google Gemini API, designed to deliver structured, multi-source research reports with real-time streaming output.
+A production-level parallel research system powered by Google Gemini API, delivering structured multi-source research reports with real-time streaming.
 
 **How It Works**
 
@@ -277,8 +253,8 @@ Structured Report — streamed via SSE in real-time
 | Capability | Details |
 |------------|---------|
 | Parallel Search | Multiple sources searched simultaneously via `ThreadPoolExecutor` |
-| Primary Synthesis | Google Gemini API — higher quality, structured, citation-aware reports |
-| Fallback Synthesis | Groq LLaMA — activates automatically on Gemini timeout or failure |
+| Primary Synthesis | Google Gemini API — structured, citation-aware reports |
+| Fallback Synthesis | Groq LLaMA — activates automatically on Gemini timeout |
 | Real-Time Streaming | Results stream token-by-token via Server-Sent Events |
 | Thinking Effort | Off / Low / Medium / High depth selector |
 | Gap Analysis | AI identifies and fills missing information mid-research |
@@ -290,7 +266,6 @@ Structured Report — streamed via SSE in real-time
 - Technology comparisons and evaluations
 - Market research and competitive analysis
 - Current events and recent updates
-- Product and industry analysis
 - Complex topic exploration
 
 ---
@@ -299,22 +274,16 @@ Structured Report — streamed via SSE in real-time
 
 **AI Resume Generator**
 
-Generates professional, ATS-optimized resumes instantly.
-
 - ATS-friendly formatting
 - Structured sections (Summary, Skills, Experience, Education)
-- Career-focused summaries
-- Skills optimization
+- Career-focused summaries and skills optimization
 - PDF export support
 
 **AI Email Writer**
 
-Generates professional emails across multiple communication styles.
-
 - Professional, formal, casual, technical, business, and friendly tones
 - Context-aware email generation
-- Subject line suggestions
-- One-click copy and export
+- Subject line suggestions and one-click export
 
 ---
 
@@ -329,7 +298,7 @@ Concurrent multi-file analysis supporting up to **10 files simultaneously** with
 | Documents | PDF, DOCX, TXT |
 | Data | XLSX, CSV, JSON, XML |
 | Presentations | PPTX |
-| Code | Source code files (all major languages) |
+| Code | All major programming languages |
 | Archives | ZIP |
 | Images | PNG, JPG, WEBP (via Vision System) |
 
@@ -340,20 +309,17 @@ Concurrent multi-file analysis supporting up to **10 files simultaneously** with
 - Spreadsheet analysis and data interpretation
 - Presentation content extraction
 - Code understanding and explanation
-- Structured content summarization
 
 ---
 
 ### 4.5 Multimodal AI Vision System
 
-Intelligent visual understanding for uploaded images and screenshots.
-
 | Capability | Description |
 |------------|-------------|
 | Scene Analysis | Understands and describes visual scenes |
-| Screenshot Understanding | Reads and explains UI screenshots and screen captures |
+| Screenshot Understanding | Reads and explains UI screenshots |
 | OCR Extraction | Extracts text from images accurately |
-| Diagram Interpretation | Understands flowcharts, system diagrams, and technical visuals |
+| Diagram Interpretation | Understands flowcharts and system diagrams |
 | UI Analysis | Analyzes user interface designs and layouts |
 | Object Identification | Identifies and describes objects in images |
 | Technical Image Explanation | Explains graphs, charts, and technical visuals |
@@ -364,20 +330,13 @@ Intelligent visual understanding for uploaded images and screenshots.
 
 Text-to-image generation powered by Cloudflare Workers AI — serverless, fast, and free-tier compatible.
 
-**Generation Types**
-
-- Realistic images
-- Digital artwork and illustrations
-- Creative concept visuals
-- Wallpapers and backgrounds
-- AI-generated scenes
-- Visual prototypes
+- Realistic images and digital artwork
+- Creative concept visuals and illustrations
+- Wallpapers, AI-generated scenes, visual prototypes
 
 ---
 
 ### 4.7 Authentication Infrastructure
-
-Secure, production-grade authentication powered by Google OAuth 2.0.
 
 | Feature | Details |
 |---------|---------|
@@ -389,8 +348,6 @@ Secure, production-grade authentication powered by Google OAuth 2.0.
 ---
 
 ### 4.8 Persistent AI Memory
-
-A contextual memory engine that enables personalized, continuous AI interactions.
 
 - Username and preference storage
 - Conversation continuity across sessions
@@ -420,8 +377,6 @@ A contextual memory engine that enables personalized, continuous AI interactions
 
 ## 6. System Architecture
 
-Pranox AI follows a modular, layered architecture designed for maintainability, resilience, and horizontal scalability.
-
 ```
 ┌─────────────────────────────────────────────────────┐
 │                  Frontend Interface Layer             │
@@ -440,12 +395,11 @@ Pranox AI follows a modular, layered architecture designed for maintainability, 
      │              │                  │
 ┌────▼────┐  ┌──────▼──────┐  ┌───────▼───────┐
 │   AI    │  │    Deep     │  │     File      │
-│Processing│  │  Research  │  │  Processing   │
-│  Layer  │  │   Engine   │  │    Engine     │
-│         │  │             │  │               │
-│Gemini   │  │Parallel     │  │PDF·DOCX·XLSX  │
-│+ Groq   │  │ThreadPool   │  │CSV·PPTX·ZIP   │
-│Fallback │  │+ SSE Stream │  │Code·Images    │
+│ Engine  │  │  Research   │  │  Processing   │
+│         │  │   Engine    │  │    Engine     │
+│ Gemini  │  │  Parallel   │  │  PDF · DOCX   │
+│  +Groq  │  │ ThreadPool  │  │  XLSX · ZIP   │
+│Fallback │  │ +SSE Stream │  │  Code · Imgs  │
 └────┬────┘  └──────┬──────┘  └───────┬───────┘
      │              │                  │
 ┌────▼──────────────▼──────────────────▼───────┐
@@ -468,9 +422,7 @@ Pranox AI follows a modular, layered architecture designed for maintainability, 
 
 ## 7. AI Engine Architecture
 
-### Dual-Engine Design
-
-Pranox AI uses a primary/fallback engine pattern to ensure research pipeline reliability:
+### Dual-Engine Fallback Design
 
 ```
 Incoming Request
@@ -491,19 +443,17 @@ Incoming Request
 
 ### LLM-Driven Search Decision
 
-Unlike traditional keyword matching, Pranox AI uses a dedicated `search_decision()` LLM call to determine if a user query requires live web data:
-
 ```
 User Message
      │
      ▼
-search_decision() ── LLM evaluates intent ──▶ needs_search: true/false
+search_decision() — LLM evaluates intent ──▶ needs_search: true / false
      │
-  true                                false
-     │                                  │
-     ▼                                  ▼
-Serper API                        Direct LLM Response
-Web Search                        (no search overhead)
+  true                              false
+     │                                │
+     ▼                                ▼
+Serper API                      Direct LLM Response
+Web Search                      (no search overhead)
      │
      ▼
 Results injected into context
@@ -531,7 +481,7 @@ ThreadPoolExecutor
 Evidence Aggregator
   │
   ▼
-Gap Analyzer (checks for missing info, re-queries if needed)
+Gap Analyzer (re-queries if information is missing)
   │
   ▼
 Synthesis Engine (Gemini → Groq fallback)
@@ -561,11 +511,11 @@ SSE Stream → Frontend (real-time token delivery)
 | Optimization | Implementation |
 |-------------|----------------|
 | Parallel Research | `ThreadPoolExecutor` — multiple sources processed concurrently |
-| Real-Time Streaming | SSE — users receive incremental output, no blocking wait |
+| Real-Time Streaming | SSE — users receive incremental output with no blocking wait |
 | Fallback Engine | Groq activates automatically on Gemini timeout — zero visible downtime |
-| Timeout Guards | Explicit timeout limits on all `concurrent.futures` calls to prevent Render free-tier resource exhaustion |
-| Graceful Degradation | All failure paths return structured error responses — no blank screens or crashes |
-| Thinking Effort Control | Off/Low/Medium/High selector — users control compute depth per query |
+| Timeout Guards | Explicit timeout limits on all `concurrent.futures` calls |
+| Graceful Degradation | All failure paths return structured error responses — no crashes |
+| Thinking Effort Control | Off / Low / Medium / High — users control compute depth per query |
 
 ---
 
@@ -591,8 +541,6 @@ SSE Stream → Frontend (real-time token delivery)
 | Emotion Detection | ✅ Live |
 | Cloud Deployment on Render | ✅ Live |
 
----
-
 ### Phase 2 — Autonomous Agent Layer 🔧 In Development
 
 | Feature | Status |
@@ -603,8 +551,6 @@ SSE Stream → Frontend (real-time token delivery)
 | Zoom Integration | 🔧 Planned |
 | Browser Automation Agent | 🔧 Planned |
 | Multi-Tenant OAuth Flow Management | 🔧 In Development |
-
----
 
 ### Phase 3 — Ecosystem Expansion 📋 Planned
 
@@ -617,20 +563,13 @@ SSE Stream → Frontend (real-time token delivery)
 | Enterprise Dashboard | 📋 Planned |
 | Team Collaboration Platform | 📋 Planned |
 | Multi-Language Support | 📋 Planned |
-| Advanced Research Agents | 📋 Planned |
 | Deep Research — Source Ranking & Citation System | 📋 Planned |
 
 ---
 
 ## 11. Founder
 
-<table>
-<tr>
-<td width="100%">
-
-### Chetansaipranav R
-
-**Founder & Creator — Pranox AI**
+**Chetansaipranav R** — Founder & Creator
 
 - 2nd Year B.E. Computer Science & Engineering
 - Bapuji Institute of Engineering & Technology (BIET), Davanagere, Karnataka
@@ -640,23 +579,19 @@ SSE Stream → Frontend (real-time token delivery)
 
 > *"Building intelligent AI systems to simplify coding, content creation, deep research, and productivity — accessible to everyone."*
 
-</td>
-</tr>
-</table>
-
 ---
 
 ## 12. Official Links
 
 | Platform | URL |
 |----------|-----|
-| 🌐 **Website** | https://pranox-ai.onrender.com |
-| 💻 **GitHub** | https://github.com/Pranox-Ai/pranox-ai |
-| 🐦 **X (Twitter)** | https://x.com/Pranoxgroups |
-| 📸 **Instagram** | https://www.instagram.com/pranoxgroups |
-| 🔗 **LinkedIn** | https://www.linkedin.com/in/chetansaipranav-r-a6b18333b |
-| 🚀 **Product Hunt** | https://www.producthunt.com/@pranoxai |
-| 💜 **Support** | https://razorpay.me/@pranoxai |
+| 🌐 Website | https://pranox-ai.onrender.com |
+| 💻 GitHub | https://github.com/Pranox-Ai/pranox-ai |
+| 🐦 X (Twitter) | https://x.com/Pranoxgroups |
+| 📸 Instagram | https://www.instagram.com/pranoxgroups |
+| 🔗 LinkedIn | https://www.linkedin.com/in/chetansaipranav-r-a6b18333b |
+| 🚀 Product Hunt | https://www.producthunt.com/@pranoxai |
+| 💜 Support | https://razorpay.me/@pranoxai |
 
 ---
 
@@ -664,12 +599,12 @@ SSE Stream → Frontend (real-time token delivery)
 
 Contributions, feature ideas, bug reports, and collaboration opportunities are welcome.
 
-**To contribute:**
+**Steps to contribute:**
 
 1. Fork the repository
-2. Create a new feature branch (`git checkout -b feature/your-feature-name`)
-3. Commit your changes (`git commit -m 'Add: your feature description'`)
-4. Push to the branch (`git push origin feature/your-feature-name`)
+2. Create a new feature branch — `git checkout -b feature/your-feature-name`
+3. Commit your changes — `git commit -m 'Add: your feature description'`
+4. Push to the branch — `git push origin feature/your-feature-name`
 5. Open a Pull Request
 
 For major changes, please open an issue first to discuss what you would like to change.
@@ -689,10 +624,6 @@ from the copyright holder.
 
 ---
 
-<p align="center">
-  <strong>Pranox AI</strong> · Built with ❤️ by Chetansaipranav R · Davanagere, Karnataka · 2026
-</p>
+*Pranox AI · Built by Chetansaipranav R · Davanagere, Karnataka · 2026*
 
-<p align="center">
-  Artificial Intelligence should not replace human creativity — it should amplify human potential.
-</p>
+*Artificial Intelligence should not replace human creativity — it should amplify human potential.*
